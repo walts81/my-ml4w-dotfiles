@@ -1,0 +1,7 @@
+#ZSH_THEME="powerlevel10k/powerlevel10k"
+
+[[ ! -f ~/.bash_aliases ]] || source ~/.bash_aliases
+
+eval "$(zoxide init bash --cmd cd)"
+
+[ -f "$HOME/.config/zsh/functions/ytsearch.zsh" ] && source "$HOME/.config/zsh/functions/ytsearch.zsh"

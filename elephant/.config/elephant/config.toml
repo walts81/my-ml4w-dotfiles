@@ -1,0 +1,8 @@
+[[providers]]
+name = "bitwarden"
+
+[[providers]]
+name = "calc"
+
+[[providers]]
+name = "bluetooth"

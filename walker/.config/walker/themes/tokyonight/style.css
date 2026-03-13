@@ -1,0 +1,89 @@
+@import "../default/style.css";
+
+@define-color selected-text #c0caf5;
+@define-color text #a9b1d6;
+@define-color base #1a1b26;
+@define-color border #414868;
+@define-color foreground #c0caf5;
+@define-color background #24283b;
+
+@define-color accent1 #f7768e;
+@define-color accent2 #7dcfff;
+@define-color accent3 #ff9e64;
+@define-color accent4 #bb9af7;
+@define-color accent5 #9ece6a;
+@define-color workspace_active #7aa2f7;
+
+/* Walker window styling with Tokyo Night theme */
+window {
+  /* Using Tokyo Night Storm Background (#24283b) with 0.95 opacity */
+  background-color: rgba(36, 40, 59, 0.95);
+  border: 2px solid @border;
+  border-radius: 12px;
+}
+
+/* Input field styling */
+#input {
+  background-color: transparent;
+  color: @text;
+  border: none;
+  padding: 8px 12px;
+}
+
+/* Search results list */
+#scroll {
+  background-color: transparent;
+}
+
+/* Individual list items */
+.item {
+  background-color: transparent;
+  color: @text;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+/* Selected/highlighted item */
+.item:selected {
+  /* Using Tokyo Night Blue (#7aa2f7) with 0.3 opacity for a subtle glow */
+  background-color: rgba(122, 162, 247, 0.3);
+  color: @selected-text;
+}
+
+child .item-box {
+  padding-right: 0.75rem;
+}
+
+child:selected .item-box {
+  background-color: rgba(122, 162, 247, 0.3);
+  color: @selected-text;
+  border-radius: 1rem;
+}
+
+/* Item text and labels */
+.label {
+  color: @text;
+}
+
+.item:selected .label {
+  color: @selected-text;
+}
+
+/* Icons */
+.icon {
+  color: @accent5;
+}
+
+.item:selected .icon {
+  color: @selected-text;
+}
+
+/* Match highlighting in search results */
+.match {
+  color: @accent4;
+  font-weight: bold;
+}
+
+.item:selected .match {
+  color: @accent4;
+}
