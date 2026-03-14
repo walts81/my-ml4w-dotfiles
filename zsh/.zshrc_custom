@@ -2,6 +2,14 @@
 
 [[ ! -f ~/.bash_aliases ]] || source ~/.bash_aliases
 
+for p in "$HOME/.local/bin" "$HOME/.opencode/bin" "$HOME/.volta/bin"; do
+  [[ -d "$p" ]] && path+=("$p")
+done
+
+(( ! ${+functions[p10k]} )) || p10k finalize
+
 eval "$(zoxide init bash --cmd cd)"
 
-[ -f "$HOME/.config/zsh/functions/ytsearch.zsh" ] && source "$HOME/.config/zsh/functions/ytsearch.zsh"
+for fn in "$HOME/.config/zsh/functions"/**/*.zsh(N); do
+  source "$fn"
+done
